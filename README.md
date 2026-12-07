@@ -26,23 +26,28 @@ Sample Superstore: 9,994 order lines, 5,009 distinct orders, 793 customers and 1
 | Loss-making order lines | 1,871 |
 
 ## Dashboard pages
+
 ### Executive Overview
+
 Sales trends, headline KPIs, category and regional performance.
 
-![Executive Overview](screenshots/executive_overview.png)
+![Executive Overview](executive_overview.png.png)
 
 ### Product & Profitability
+
 Sub-category profits, discount-band margins and loss-making products.
 
-![Product and Profitability](screenshots/product_profitability.png)
+![Product and Profitability](product_profitability.png.png)
 
 ### Regional & Customer
+
 State performance, customer segments, repeat purchases and top customers.
 
-![Regional and Customer](screenshots/regional_customer.png)
+![Regional and Customer](regional_customer.png.png)
 
 ## Data model
-![Star schema](screenshots/data_model.png)
+
+![Star schema](data_model.png.png)
 
 ## Key findings
 - Sales grew 20.36% in 2017 compared with 2016.
